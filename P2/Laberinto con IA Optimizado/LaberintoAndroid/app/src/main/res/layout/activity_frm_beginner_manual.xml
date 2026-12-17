@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Conserva nombres: picMouse, picLaberynth, picWalker, picCheese, txtData -->
+        <FrameLayout
+            android:id="@+id/board"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal">
+
+            <ImageView
+                android:id="@+id/picMouse"
+                android:layout_width="60dp"
+                android:layout_height="84dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="4dp"
+                android:src="@drawable/raton_perez"
+                android:contentDescription="picMouse" />
+
+            <!-- Tamaño base 475dp (como el original 475x475). Se escala en código para ajustarse a la pantalla. -->
+            <ImageView
+                android:id="@+id/picLaberynth"
+                android:layout_width="475dp"
+                android:layout_height="475dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/laberinto1"
+                android:scaleType="fitXY"
+                android:contentDescription="picLaberynth" />
+
+            <!-- picWalker: la posición/escala inicial se ajusta en código según el tamaño real del laberinto. -->
+            <ImageView
+                android:id="@+id/picWalker"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:layout_marginStart="0dp"
+                android:layout_marginTop="0dp"
+                android:src="@drawable/megaman_moving"
+                android:contentDescription="picWalker" />
+
+            <ImageView
+                android:id="@+id/picCheese"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="96dp"
+                android:src="@drawable/ima_queso"
+                android:contentDescription="picCheese" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/txtData"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:layout_marginTop="8dp"
+            android:background="#EEEEEE"
+            android:enabled="false"
+            android:padding="8dp"
+            android:text="" />
+
+        <!-- Controles tipo D-pad (más cómodos que botones en fila) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnUp"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:text="▲" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/btnLeft"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:text="◀" />
+
+                <View
+                    android:layout_width="72dp"
+                    android:layout_height="72dp" />
+
+                <Button
+                    android:id="@+id/btnRight"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:text="▶" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnDown"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:text="▼" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSpeech"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Hablar (Speech)" />
+
+    </LinearLayout>
+</ScrollView>

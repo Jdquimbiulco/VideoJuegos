@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Conserva nombres de controles del original: grbMenu, btnBeginnerManual, btnBeginnerAutomatic, button1, btnExit -->
+    <LinearLayout
+        android:id="@+id/grbMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnBeginnerManual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Laberinto Nivel Principiante Manual" />
+
+        <Button
+            android:id="@+id/btnBeginnerAutomatic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Laberinto Nivel Principiante Automático (Regla de la Mano Derecha)" />
+
+        <Button
+            android:id="@+id/button1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Laberinto Nivel Principiante Automático (Regla de la Mano Izquierda)" />
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Salir" />
+    </LinearLayout>
+
+</LinearLayout>
